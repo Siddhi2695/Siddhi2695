@@ -70,18 +70,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Siddhi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Siddhi2695\&show_icons=true\&theme=radical)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Siddhi2695\&theme=radical)
-
----
-
 ## 🌐 Connect With Me
 
 * 💼 GitHub: https://github.com/Siddhi2695
